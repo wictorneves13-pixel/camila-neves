@@ -1,0 +1,103 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: site
+    label: Site da Camila
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: hero
+        label: Topo do site
+        type: object
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: sobrenome, label: Sobrenome, type: string }
+          - { name: selo, label: Frase pequena acima do nome, type: string }
+          - { name: linha, label: "Temas (separe com •)", type: string }
+          - { name: texto, label: Texto de apresentação, type: text }
+          - { name: foto, label: Foto principal, type: image }
+          - { name: seguidores, label: "Seguidores (ex.: 10,4 mil)", type: string }
+          - { name: selo_foto, label: Selo em cima da foto, type: string }
+      - name: numeros
+        label: Números
+        type: object
+        list: true
+        fields:
+          - { name: valor, label: Número, type: string }
+          - { name: rotulo, label: Descrição, type: string }
+      - name: faixa
+        label: "Palavras da faixa que passa (separe com vírgula)"
+        type: string
+      - name: sobre
+        label: Sobre mim
+        type: object
+        fields:
+          - { name: citacao, label: Frase de destaque, type: string }
+          - { name: assinatura, label: Texto embaixo da frase, type: string }
+          - { name: paragrafos, label: "Parágrafos (use **assim** pra negrito)", type: text, list: true }
+          - name: ficha
+            label: Ficha
+            type: object
+            list: true
+            fields:
+              - { name: rotulo, label: Título, type: string }
+              - { name: valor, label: Texto, type: string }
+      - name: pilares
+        label: Pilares
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: Título, type: string }
+          - { name: destaque, label: Complemento em itálico, type: string }
+          - { name: texto, label: Texto, type: text }
+          - { name: tags, label: "Etiquetas (separe com vírgula)", type: string }
+          - { name: foto, label: Foto, type: image }
+          - { name: enquadramento, label: "Enquadramento da foto (ex.: 50% 30%)", type: string }
+      - name: galeria
+        label: Galeria (Na vida real)
+        type: object
+        list: true
+        fields:
+          - { name: foto, label: Foto, type: image }
+          - { name: descricao, label: Descrição da foto, type: string }
+      - name: rotina
+        label: Rotina e dicas de amiga
+        type: object
+        list: true
+        fields:
+          - { name: aba, label: Nome do dia, type: string }
+          - { name: dica, label: Dica de amiga, type: text }
+          - { name: itens, label: "Itens (use **assim** pra negrito)", type: string, list: true }
+      - name: parcerias
+        label: Parcerias
+        type: object
+        fields:
+          - { name: intro, label: Texto de abertura, type: text }
+          - name: formatos
+            label: O que eu faço pela sua marca
+            type: object
+            list: true
+            fields:
+              - { name: titulo, label: Título, type: string }
+              - { name: texto, label: Texto, type: text }
+          - name: marcas
+            label: Marcas parceiras
+            type: object
+            list: true
+            fields:
+              - { name: nome, label: Nome da marca, type: string }
+      - name: contato
+        label: Contato
+        type: object
+        fields:
+          - { name: titulo, label: Título, type: string }
+          - { name: destaque, label: Título em itálico, type: string }
+          - { name: texto, label: Texto, type: text }
+          - { name: whatsapp, label: "WhatsApp só números com 55 e DDD (ex.: 556182707226)", type: string }
+          - { name: whatsapp_exibido, label: "WhatsApp como aparece no site", type: string }
+          - { name: mensagem, label: Mensagem que já vem escrita no WhatsApp, type: string }
+          - { name: instagram, label: Instagram (sem @), type: string }
+          - { name: foto, label: Foto do contato, type: image }

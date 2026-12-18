@@ -1,0 +1,203 @@
+{
+  "hero": {
+    "selo": "Criadora de conteúdo · Brasília ⇄ Bahia",
+    "nome": "Camila",
+    "sobrenome": "Neves",
+    "linha": "lifestyle • gym • beleza • fé",
+    "texto": "Treino com humor, autocuidado sem neura e uma fé que segura tudo. Eu mostro a vida real, do leg day à missa, da bike no parque ao pé na areia.",
+    "foto": "img/camila-lago-bolsa.webp",
+    "seguidores": "10,4 mil",
+    "selo_foto": "BSB ⇄ BA"
+  },
+  "numeros": [
+    {
+      "valor": "10,4 mil",
+      "rotulo": "seguidores"
+    },
+    {
+      "valor": "4",
+      "rotulo": "pilares de conteúdo"
+    },
+    {
+      "valor": "2",
+      "rotulo": "casas: Brasília e Bahia"
+    },
+    {
+      "valor": "26",
+      "rotulo": "anos de vida real"
+    }
+  ],
+  "faixa": "treino, beleza, fé, lifestyle, autocuidado, dica de amiga, BSB ⇄ BA",
+  "sobre": {
+    "citacao": "Eu sou aquilo que Deus pensa de mim.",
+    "assinatura": "a frase que abre a minha bio, e a minha vida 🌹",
+    "paragrafos": [
+      "Oi, eu sou a **Camila**, tenho 26 anos e vivo entre **Brasília (Taguatinga) e a Bahia**. Dois lugares, um coração só. No meu perfil você encontra o que eu vivo de verdade: academia, beleza, igreja e os momentos simples que fazem a vida valer a pena.",
+      "Sou devota de **Santa Teresinha do Menino Jesus** e já servi na **Comissão de Eventos do EJOC**. E sim: dá pra amar a Deus, treinar pesado e ainda arrasar no look de oncinha. 🐆"
+    ],
+    "ficha": [
+      {
+        "rotulo": "Base",
+        "valor": "Brasília, Taguatinga, e Bahia"
+      },
+      {
+        "rotulo": "Conteúdo",
+        "valor": "lifestyle, gym, beleza, fé e saúde"
+      },
+      {
+        "rotulo": "Tom",
+        "valor": "leve, engraçado e bem próximo, papo de amiga"
+      },
+      {
+        "rotulo": "Formato",
+        "valor": "Reels, stories do dia a dia e fotos no feed"
+      }
+    ]
+  },
+  "pilares": [
+    {
+      "titulo": "Treino",
+      "destaque": "& academia",
+      "texto": "Leg day, dica de amiga e aquela sofrência boa que a gente posta rindo. Constância acima de perfeição.",
+      "tags": "leg day, dica de amiga, constância",
+      "foto": "img/camila-smartfit.webp",
+      "enquadramento": "47% 40%"
+    },
+    {
+      "titulo": "Beleza",
+      "destaque": "& autocuidado",
+      "texto": "Mini vlogs de autocuidado, sobrancelha em dia e rituais simples. Beleza é cuidado, não cobrança.",
+      "tags": "autocuidado, sobrancelhas, skincare",
+      "foto": "img/camila-beleza.webp",
+      "enquadramento": "55% 40%"
+    },
+    {
+      "titulo": "Fé",
+      "destaque": "que sustenta",
+      "texto": "Igreja, EJOC e a devoção a Santa Teresinha. É daqui que vem a força pra tudo o resto.",
+      "tags": "EJOC, Santa Teresinha, comunidade",
+      "foto": "img/camila-fe.webp",
+      "enquadramento": "50% 20%"
+    },
+    {
+      "titulo": "Lifestyle",
+      "destaque": "BSB ⇄ BA",
+      "texto": "Bike no Parque da Cidade, cachoeira, praia e aniversário com quem eu amo.",
+      "tags": "bike, cachoeira, praia, família",
+      "foto": "img/camila-lifestyle.webp",
+      "enquadramento": "38% 30%"
+    }
+  ],
+  "galeria": [
+    {
+      "foto": "img/camila-vestido-marrom.webp",
+      "descricao": "Camila de vestido marrom de cetim"
+    },
+    {
+      "foto": "img/camila-sorriso-lago.webp",
+      "descricao": "Camila sorrindo à beira do lago"
+    },
+    {
+      "foto": "img/camila-adrena.webp",
+      "descricao": "Camila na academia com top amarelo"
+    },
+    {
+      "foto": "img/ig-sorriso.webp",
+      "descricao": "Camila sorrindo à noite"
+    },
+    {
+      "foto": "img/camila-corset.webp",
+      "descricao": "Camila de corset preto"
+    },
+    {
+      "foto": "img/ig-show.webp",
+      "descricao": "Camila em um show"
+    },
+    {
+      "foto": "img/camila-gym.webp",
+      "descricao": "Camila na academia com conjunto lilás"
+    },
+    {
+      "foto": "img/ig-oculos.webp",
+      "descricao": "Camila de óculos escuros"
+    }
+  ],
+  "rotina": [
+    {
+      "aba": "Dia de treino",
+      "dica": "Amiga, o segredo não é treinar perfeito todo dia, é aparecer. Nem que seja reclamando do leg day inteiro.",
+      "itens": [
+        "**Antes:** look que me faz sentir poderosa (oncinha nunca falha 🐆) e garrafinha cheia.",
+        "**Durante:** foco no exercício e uma risada ou outra entre as séries. Sofrência com humor.",
+        "**Depois:** proteína, banho e a certeza de que descer escada amanhã vai ser um evento."
+      ]
+    },
+    {
+      "aba": "Dia de autocuidado",
+      "dica": "Autocuidado não é luxo, é manutenção da alma. Uma sobrancelha feita muda até o humor da semana.",
+      "itens": [
+        "**Ritual:** skincare sem pressa, espelho, música boa e zero cobrança de perfeição.",
+        "**Detalhe:** sobrancelha em dia e aquele produtinho que eu realmente uso e indico.",
+        "**Resultado:** sair de casa se sentindo a própria protagonista, porque você é."
+      ]
+    },
+    {
+      "aba": "Dia de fé & descanso",
+      "dica": "Tem dia que o treino é da alma: missa, oração e descansar sem culpa. Deus também trabalha no silêncio.",
+      "itens": [
+        "**Começo:** oração e gratidão antes de qualquer tela. A fé vem primeiro. 🌹",
+        "**Comunidade:** igreja e EJOC, servindo e sendo cuidada ao mesmo tempo.",
+        "**Descanso:** família, natureza ou só ficar quietinha recarregando pra semana."
+      ]
+    }
+  ],
+  "parcerias": {
+    "intro": "Eu só indico o que uso e vivo de verdade, e é por isso que a minha comunidade confia. Atendo marcas de Brasília, da Bahia e de onde mais o conteúdo chegar.",
+    "formatos": [
+      {
+        "titulo": "Reels",
+        "texto": "Vídeo no meu perfil mostrando o produto ou o serviço dentro da minha rotina, no meu tom."
+      },
+      {
+        "titulo": "Stories",
+        "texto": "Sequência de stories com link, enquete ou cupom pra seguidora usar na hora."
+      },
+      {
+        "titulo": "Cupom exclusivo",
+        "texto": "Um código com a minha cara pra você medir quantas vendas vieram de mim."
+      },
+      {
+        "titulo": "Presença em eventos",
+        "texto": "Inaugurações, aulões e ações da sua marca, com cobertura nos stories."
+      },
+      {
+        "titulo": "Conteúdo pra marca",
+        "texto": "Vídeos e fotos gravados por mim pra você usar nas redes e nos anúncios da sua empresa."
+      }
+    ],
+    "marcas": [
+      {
+        "nome": "Smart Fit"
+      },
+      {
+        "nome": "Adrena Hunter"
+      },
+      {
+        "nome": "Romã Beauty"
+      },
+      {
+        "nome": "Ordinário B&M"
+      }
+    ]
+  },
+  "contato": {
+    "titulo": "Vamos",
+    "destaque": "conversar?",
+    "texto": "Para parcerias, convites e propostas, o caminho mais rápido é o meu WhatsApp. Me chama lá que eu respondo com carinho. 🌹",
+    "whatsapp": "556182707226",
+    "whatsapp_exibido": "(61) 8270-7226",
+    "mensagem": "Oi, Camila! Vi seu mídia kit e quero falar sobre uma parceria.",
+    "instagram": "camila_neves1",
+    "foto": "img/camila-tattoo.webp"
+  }
+}
